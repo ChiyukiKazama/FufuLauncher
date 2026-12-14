@@ -237,6 +237,12 @@
   <data name="QuickFpsUnbound" xml:space="preserve">
     <value>Unbound</value>
   </data>
+  <data name="QuickFpsAdminWarningMessage" xml:space="preserve">
+    <value>Administrator privileges are required for global hotkeys in-game</value>
+  </data>
+  <data name="QuickFpsRestartAsAdmin" xml:space="preserve">
+    <value>Restart as administrator</value>
+  </data>
   <data name="SectionUpdate" xml:space="preserve">
     <value>Check for Updates</value>
   </data>

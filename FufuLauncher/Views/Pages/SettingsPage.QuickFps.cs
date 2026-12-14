@@ -97,6 +97,14 @@ public sealed partial class SettingsPage
             fpsBoxes[i].IsEnabled = enabled;
             keyBoxes[i].IsEnabled = enabled;
         }
+
+        var showAdminWarning = enabled && !SystemEnvironmentHelper.IsRunningAsAdministrator();
+        QuickFpsAdminInfoBar.Visibility = showAdminWarning ? Visibility.Visible : Visibility.Collapsed;
+    }
+
+    private void OnQuickFpsRestartAsAdminClick(object sender, RoutedEventArgs e)
+    {
+        AppRestartHelper.TryRestart(asAdministrator: true);
     }
 
     private void OnQuickFpsEnabledToggled(object sender, RoutedEventArgs e)

@@ -2011,6 +2011,40 @@
                                                   Toggled="OnQuickFpsEnabledToggled" />
                                 </Grid>
 
+                                <Border x:Name="QuickFpsAdminInfoBar"
+                                        Visibility="Collapsed"
+                                        Background="{ThemeResource SystemFillColorCautionBackgroundBrush}"
+                                        BorderBrush="{ThemeResource InfoBarBorderBrush}"
+                                        BorderThickness="{ThemeResource InfoBarBorderThickness}"
+                                        CornerRadius="{ThemeResource ControlCornerRadius}"
+                                        Padding="12,6"
+                                        Margin="0,4,0,6">
+                                    <Grid ColumnSpacing="10">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <FontIcon Grid.Column="0"
+                                                  Glyph="&#xE7BA;"
+                                                  FontSize="14"
+                                                  Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                                                  VerticalAlignment="Center" />
+                                        <TextBlock Grid.Column="1"
+                                                   Text="{helpers:Loc Key=QuickFpsAdminWarningMessage}"
+                                                   FontSize="12"
+                                                   TextWrapping="Wrap"
+                                                   VerticalAlignment="Center" />
+                                        <Button Grid.Column="2"
+                                                Content="{helpers:Loc Key=QuickFpsRestartAsAdmin}"
+                                                FontSize="12"
+                                                Padding="10,4"
+                                                MinHeight="0"
+                                                VerticalAlignment="Center"
+                                                Click="OnQuickFpsRestartAsAdminClick" />
+                                    </Grid>
+                                </Border>
+
                                 <Rectangle Style="{StaticResource RowDividerStyle}" />
 
                                 <Grid Style="{StaticResource SettingsRowStyle}">
